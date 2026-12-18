@@ -38,7 +38,7 @@ My goal is not just to complete a course but to understand the concepts and appl
 
 | Day | Topics | Status | Documentation |
 |---|---|---|---|
-| Day 01 | Python Installation, VS Code Setup & REPL | ✅ Completed | [View Notes](./Day-01/README.md) |
+| Day 01 | Python Installation, VS Code Setup & REPL | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/74c5753e2f95da5e3835ba5013f099188e64f614/Day-01/Python%20Installation.md) |
 | Day 02 | Coming Soon | ⏳ Upcoming | - |
 | Day 03 | Coming Soon | ⏳ Upcoming | - |
 | Day 04–30 | To Be Updated | ⏳ Upcoming | - |
