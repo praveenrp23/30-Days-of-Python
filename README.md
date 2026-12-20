@@ -26,20 +26,20 @@ My goal is not just to complete a course but to understand the concepts and appl
 | Metric | Progress |
 |---|---|
 | Total Duration | 30 Days |
-| Days Completed | 1 / 30 |
-| Days Remaining | 29 |
+| Days Completed | 2 / 30 |
+| Days Remaining | 28 |
 | Current Status | In Progress |
 
 **Overall Progress:**
 
-`███░░░░░░░░░░░░░░░░░░░` 3.33%
+`████░░░░░░░░░░░░░░░░░░` 6.67%
 
 ## 📅 Daily Learning Log
 
 | Day | Topics | Status | Documentation |
 |---|---|---|---|
 | Day 01 | Python Installation, VS Code Setup & REPL | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/74c5753e2f95da5e3835ba5013f099188e64f614/Day-01/Python%20Installation.md) |
-| Day 02 | Coming Soon | ⏳ Upcoming | - |
+| Day 02 | Python Basics, Variables, Data Types, Report Card Printer Workshop & Strings | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/7508c7f03cffad4436a2584bbae4322a43bea490/Day-02/Python%20Basics%2C%20Variables%2C%20Data%20Types%20%2CStrings.md) |
 | Day 03 | Coming Soon | ⏳ Upcoming | - |
 | Day 04–30 | To Be Updated | ⏳ Upcoming | - |
 
@@ -82,9 +82,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 
 ## 🚀 The Journey Begins!
 
-**Day 01 – Completed!**
+**Day 02 – Completed!**
 
-One day down, 29 more to go.
+Two days down, 28 more to go.
 
 Let's learn, practice, build, and grow!
 
