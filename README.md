@@ -26,13 +26,13 @@ My goal is not just to complete a course but to understand the concepts and appl
 | Metric | Progress |
 |---|---|
 | Total Duration | 30 Days |
-| Days Completed | 3 / 30 |
-| Days Remaining | 27 |
+| Days Completed | 4 / 30 |
+| Days Remaining | 26 |
 | Current Status | In Progress |
 
 **Overall Progress:**
 
-`██████░░░░░░░░░░░░░░░░` 10%
+`█████████░░░░░░░░░░░░░` 13.33%
 
 ## 📅 Daily Learning Log
 
@@ -41,8 +41,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 | Day 01 | Python Installation, VS Code Setup & REPL | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/74c5753e2f95da5e3835ba5013f099188e64f614/Day-01/Python%20Installation.md) |
 | Day 02 | Python Basics, Variables, Data Types, Report Card Printer Workshop & Strings | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/7508c7f03cffad4436a2584bbae4322a43bea490/Day-02/Python%20Basics%2C%20Variables%2C%20Data%20Types%20%2CStrings.md) |
 | Day 03 | String Manipulation, Employee Profile Validator, Integers & Floats, Arithmetic and Augmented Assignment Operators | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/e16b57f63dd7e451128e31e297bf4a8ad2f223f0/Day-03/String%20Manipulation%2C%20Numbers%2C%20Augmented%20Assignment.md) |
-| Day 04 | Coming Soon | ⏳ Upcoming | - |
-| Day 05–30 | To Be Updated | ⏳ Upcoming | - |
+| Day 04 | Python Conditionals, Booleans, Logical Operators & Two Mini-Projects | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/e03f7a47b84eaeeba0fda4713840b28131c3298d/Day-04/Python%20Conditionals%2C%20Booleans%2C%20Logical%20Operators.md) |
+| Day 05 | Coming Soon | ⏳ Upcoming | - |
+| Day 06–30 | To Be Updated | ⏳ Upcoming | - |
 
 ## 🛠️ Tools & Resources
 
@@ -70,6 +71,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 ├── Day-03/
 │   └── README.md
 │
+├── Day-04/
+│   └── README.md
+│
 └── ...
 ```
 
@@ -83,9 +87,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 
 ## 🚀 The Journey Begins!
 
-**Day 03 – Completed!**
+**Day 04 – Completed!**
 
-Three days down, 27 more to go.
+Four days down, 26 more to go.
 
 Let's learn, practice, build, and grow!
 
