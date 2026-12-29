@@ -26,13 +26,13 @@ My goal is not just to complete a course but to understand the concepts and appl
 | Metric | Progress |
 |---|---|
 | Total Duration | 30 Days |
-| Days Completed | 4 / 30 |
-| Days Remaining | 26 |
+| Days Completed | 5 / 30 |
+| Days Remaining | 25 |
 | Current Status | In Progress |
 
 **Overall Progress:**
 
-`█████████░░░░░░░░░░░░░` 13.33%
+`█████░░░░░░░░░░░░░░░░░░░░░░░░░` 16.67%
 
 ## 📅 Daily Learning Log
 
@@ -42,8 +42,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 | Day 02 | Python Basics, Variables, Data Types, Report Card Printer Workshop & Strings | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/7508c7f03cffad4436a2584bbae4322a43bea490/Day-02/Python%20Basics%2C%20Variables%2C%20Data%20Types%20%2CStrings.md) |
 | Day 03 | String Manipulation, Employee Profile Validator, Integers & Floats, Arithmetic and Augmented Assignment Operators | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/e16b57f63dd7e451128e31e297bf4a8ad2f223f0/Day-03/String%20Manipulation%2C%20Numbers%2C%20Augmented%20Assignment.md) |
 | Day 04 | Python Conditionals, Booleans, Logical Operators & Two Mini-Projects | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/e03f7a47b84eaeeba0fda4713840b28131c3298d/Day-04/Python%20Conditionals%2C%20Booleans%2C%20Logical%20Operators.md) |
-| Day 05 | Coming Soon | ⏳ Upcoming | - |
-| Day 06–30 | To Be Updated | ⏳ Upcoming | - |
+| Day 05 | Python Functions, Scope, Caesar Cipher, Python Basics Review & RPG Character Lab | ✅ Completed | [View Notes](https://github.com/praveenrp23/30-Days-of-Python/blob/f9bfbdcb905320518fd831c6a72f6828a2f1654a/Day-05/Python%20Functions%2C%20Scope%2C%20Validation.md) |
+| Day 06 | Coming Soon | ⏳ Upcoming | - |
+| Day 07–30 | To Be Updated | ⏳ Upcoming | - |
 
 ## 🛠️ Tools & Resources
 
@@ -74,6 +75,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 ├── Day-04/
 │   └── README.md
 │
+├── Day-05/
+│   └── README.md
+│
 └── ...
 ```
 
@@ -87,9 +91,9 @@ My goal is not just to complete a course but to understand the concepts and appl
 
 ## 🚀 The Journey Begins!
 
-**Day 04 – Completed!**
+**Day 05 – Completed!**
 
-Four days down, 26 more to go.
+Five days down, 25 more to go.
 
 Let's learn, practice, build, and grow!
 
